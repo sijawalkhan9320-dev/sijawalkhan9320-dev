@@ -1,7 +1,17 @@
-## 👋 Hi, I'm [Your Name]
 
-### 🙋‍♂️ About Me
-Welcome to my GitHub profile! I'm a **JavaScript Pro Developer** with **6+ years of experience** building high-performance web and mobile applications.
+
+<P align="center" ><b>👋 Hi, I'm</b></P>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=2000&pause=1000&color=00BFFF&center=true&vCenter=true&repeat=true&width=600&lines=ReactJS+Developer;NextJS+Developer;Mobile+App+Developer;Swift+Developer;Flutter+Developer;Node.js+Developer" alt="Typing SVG" />
+</p>
+
+
+
+
+## 🙋‍♂️ About Me
+
+ I'm a **Full Stack JavaScript Developer** with over **6 years** of hands-on experience **designing**, **building**, and **deploying fast**, **scalable**, and **user-centric web** and **mobile applications**.I specialize in crafting modern frontend **interfaces**, **building robust back-end services**, and **delivering cross-platform mobile solutions** that solve real-world problems for businesses and users alike.My work blends **clean architecture**, **scalable design**, and **modern development** practices  resulting in applications that are not only powerful under the hood, but also intuitive and **user-friendly** on the surface.
 
 My core expertise lies in full-stack development with a focus on:
 - **Frontend:** React.js, Next.js, TypeScript
@@ -11,16 +21,6 @@ My core expertise lies in full-stack development with a focus on:
 
 ---
 
-### 🚀 What Can I Do for You?
-
-I build **custom business solutions** with clean architecture and scalable code. Whether it’s front-end or back-end — I deliver results.
-
-🛠️ Here are some highlights from my portfolio:
-- 🔗 **NFT Marketplace** — A platform connecting crypto buyers and sellers.
-- 🚗 **Automotive App** — Enabled car listings with over **100,000+ active users/month**.
-- 🤖 **AI Automation Tool** — GPT-4 powered image generator for creators based on user prompts.
-
----
 
 ### 🌐 Socials
 
